@@ -15,6 +15,7 @@
 
 ## 工作流与历史
 
+- `components/result-tabs.tsx` 的 `ResultTabs` 展示 V2、模拟试玩、平衡报告和规则书。`Actions` 复制或下载 `rulebookMarkdown`，下载设计时序列化完整的 `FinalStudioResult`。
 - `agents/agent-registry.ts` 汇总五个核心职位，`agents/schemas.ts` 定义输出。`lib/studio/members.ts` 的 `definition` 组合角色提示词与公共约束，`studioPlan` 按 `agent-visuals.ts` 的 `PHASE_ORDER` 插入初稿和修订顾问。
 - `lib/studio/prepare.ts` 的 `prepareRun` 校验需求、版本及编辑内容，`resumePlan` 保留已完成步骤并按角色和阶段匹配后续流程。`lib/studio/review.ts` 的 `stepOutput` 从保存的产物还原结构化输出。
 - `lib/studio/run-studio.ts` 的 `runStudio` 复用上游、执行后续步骤并存储草稿或最终结果。`contextFor` 将 `build-context.ts` 的上下文和顾问意见传给成员，`applyOutput` 更新产物并调用 `validateGameDesign` 验证 V2。`rulebook.ts` 的 `buildRulebookMarkdown` 生成规则书。
